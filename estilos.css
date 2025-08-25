@@ -1,0 +1,31 @@
+.parteHero{
+    background-color: #fff9f5;
+}
+
+/* Animación de flotación */
+.flotante {
+  animation: flotando 3.5s ease-in-out infinite;
+}
+
+@keyframes flotando {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.zoom-hover {
+  transition: transform 0.3s ease;
+}
+
+.zoom-hover:hover {
+  transform: scale(5);
+}
+
+.zoom-hover:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 20px rgba(0,0,0,0.15);
+}
+

@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="estilos.css">
+  <title>Página Principal</title>
+</head>
+<body>
+
+<!-- Navbar -->
+  <nav class="navbar navbar-expand-lg bg-primary" data-bs-theme="dark">
+  <div class="container-fluid">
+  <a class="navbar-brand" href="#">
+      <img src="./img/Loguito Definitivo_Proyecto (1).png" alt="Logo Ortega" width="120" height="120">
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarColor01" aria-controls="navbarColor01" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarColor01">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item mx-3">
+          <a class="nav-link active" href="index.html">Inicio
+            <span class="visually-hidden">(current)</span>
+          </a>
+        </li>
+        <li class="nav-item mx-3"">
+          <a class="nav-link" href="catalogo.html">Catálogo</a>
+        </li>
+        <li class="nav-item mx-3"">
+          <a class="nav-link" href="contacto.html">Contáctanos</a>
+        </li>
+        <li class="nav-item mx-3">
+          <a class="nav-link" href="acerdade.html">Acerca de</a>
+        </li>
+      </ul>
+    
+      <div class="d-flex align-items-center mx-3"">
+        <a href="carrito.html" class="btn btn-outline-light position-relative">
+          <i class="bi bi-cart-fill fs-4"></i>           
+            <span class="visually-hidden">productos en el carrito</span>
+          </span>
+        </a>
+      </div>
+
+    </div>
+  </div>
+</nav>
+<!-- FIN Navbar -->
+
+
+<!-- Segunda parte -->
+<section class="parteHero py-5" style="background-color: #FF6000;">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      
+      <div class="col-md-6">
+        <h1 class="fw-bold display-5 mb-3" style="color: #333;"> <br>¡Siente la Pasión del Deporte con Nosotros!</h1>
+        <p class="lead text-muted mb-4">
+          En nuestra tienda te ofrecemos soporte para el desarrollo deportivo, ofreciéndote productos de alta calidad con la mayor demanda en el mercado.
+          <b>¡Supera tus límites y comienza ahora!</b>
+        </p>
+
+        <!-- Boton-->
+        <div class="d-flex gap-3 mb-5">
+          <a href="#" class="btn btn-lg rounded-pill text-white px-5" style="background-color: #FF9D3C ;">VER PRODUCTOS</a>
+        </div>
+    </div>
+      <!-- Imagen principal -->
+      <div class="col-md-6 text-center">
+        <div class="position-relative d-inline-block">
+          <img src="img/playa1.jpg" class="img-fluid rounded-4 shadow" alt="Restaurante principal">
+
+          <!-- Imagenes pequeñas encima -->
+          <img src="img/materiales2.jpg" 
+          class="position-absolute rounded-4 shadow zoom-hover flotante" 
+          style="width: 150px; bottom: -25px; right: -35px; border: 5px solid white;">
+
+          <img src="img/cones.jpg" class="position-absolute rounded-4 shadow zoom-hover flotante" style="width: 140px; top: -25px; left: -35px; border: 5px solid white;">
+         
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- Fin Segunda parte -->
+
+
+<!-- Carrusel -->
+  <section class="Carrusel">
+<div id="carouselExampleCaptions" class="carousel slide">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  <div class="carousel-inner">
+
+    <div class="carousel-item active" style="max-height: 600px; object-fit: cover;">
+      <img src="./img/mikasassss.PNG" class="d-block w-100 img-fluid" style="object-fit: cover; height: 100%;" alt="Promo 1">
+      <div class="carousel-caption d-none d-md-block" style="background-color: rgba(0, 0, 0, 0.6); padding: 2rem;">
+        <h5>¡PROMOCIÓN DE APERTURA!</h5>
+        <p>15% de DESCUENTO en productos MIKASA, aplica en compras en tienda física y en efectivo. ¡Aprovechá! </p>
+      </div>
+    </div>
+
+    <div class="carousel-item" style="max-height: 600px; object-fit: cover;">
+      <img src="img/slide2.png" class="d-block w-100 img-fluid" style="object-fit: cover; height: 100%;" alt="Envios.">
+      <div class="carousel-caption d-none d-md-block" style="background-color: rgba(0, 0, 0, 0.6); padding: 2rem;">
+        <h5>HAZ TU PEDIDO YA</h5>
+        <p>Contamos con envíos al hogar. Costo adicional en ubicaciones fuera de la GAM.</p>
+      </div>
+    </div>
+
+    <div class="carousel-item" style="max-height: 600px; object-fit: cover;">
+      <img src="./img/conocenos.png" class="d-block w-100 img-fluid" style="object-fit: cover; height: 100%;" alt="Conocenos">
+      <div class="carousel-caption d-none d-md-block">
+       <a href="#" class="btn btn-lg rounded-pill text-white px-5" style="background-color: #FF9D3C ;">Ver Detalles</a>
+      </div>
+    </div>
+
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+</section>
+<!-- Fin Carrusel-->
+
+
+<!-- Productos destacados -->
+<section class="py-5" style="background-color: #D4D4D4;">
+
+  <div class="container text-center mt-5">
+    <h2 class="text-primary fw-bold mb-5">Productos destacados</h2>
+    <div class="row justify-content-center g-2">
+      
+      <!-- Producto 1 -->
+      <div class="col-sm-4 col-md-3 col-lg-2">
+        <div class="card border border-1 shadow-sm">
+          <div class="bg-naranja p-3 d-flex justify-content-center">
+            
+            <img src="img/balon1.jpg" alt="Balón" style="width: 140px; height: auto;" class="card-img-top rounded-pill">
+          </div>
+
+          <div class="card-body p-3">
+            <h6 class="text-primary mb-1">Balon MIKASA v200w</h6>
+            <p class="text-muted mb-3">₡67,000</p>
+            <a href="catalogo.html" class="btn btn-orange btn-sm w-100" style="background-color: #FF6000;">VER PRODUCTO</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Producto 2 -->
+      <div class="col-sm-4 col-md-3 col-lg-2">
+        <div class="card border border-1 shadow-sm">
+          <div class="bg-naranja p-3 d-flex justify-content-center">
+            <img src="imgProductos/10-rodilleras.jpg" alt="Balón" style="width: 140px; height: auto;" class="card-img-top rounded-pill">
+          </div>
+          <div class="card-body p-3">
+            <h6 class="text-primary mb-1">Rodilleras Mizuno LR6 </h6>
+            <p class="text-muted mb-3">₡11,000</p>
+            <a href="catalogo.html" class="btn btn-orange btn-sm w-100" style="background-color: #FF6000;" >VER PRODUCTO</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Producto 3 -->
+      <div class="col-sm-4 col-md-3 col-lg-2">
+        <div class="card border border-1 shadow-sm">
+          <div class="bg-naranja p-3 d-flex justify-content-center">
+            <img src="imgProductos/7-net.jpg" alt="Balón" style="width: 140px; height: auto;" class="card-img-top rounded-pill">
+          </div>
+          <div class="card-body p-3">
+            <h6 class="text-primary mb-1">Red de Voleibol VBN-1 </h6>
+            <p class="text-muted mb-3">₡25,000</p>
+            <a href="catalogo.html" class="btn btn-orange btn-sm w-100" style="background-color: #FF6000;">VER PRODUCTO</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section> 
+<!--FIIN DE PRODUCTOS DESTACADOS-->
+
+
+<!--Footer -->
+ <footer class="bg-primary text-white py-5">
+    <div class="container text-center">
+
+        <div class="mb-4 d-flex justify-content-center gap-3">
+        <a href="https://wa.me/+50660134288" class="d-inline-block rounded-circle border border-light p-2" style="width: 40px; height: 40px;">
+            <i class="bi bi-whatsapp text-white"></i>
+        </a>
+        <a href="https://www.facebook.com/share/1BAxe3Nhj9/" class="d-inline-block rounded-circle border border-light p-2" style="width: 40px; height: 40px;">
+            <i class="bi bi-facebook text-white"></i>
+        </a>
+        <a href="https://www.tiktok.com/@poshoo__em_011?_t=ZM-8z85ruI0PNm&_r=1" class="d-inline-block rounded-circle border border-light p-2" style="width: 40px; height: 40px;">
+            <i class="bi bi-tiktok text-white"></i>
+        </a>
+        <a href="https://www.instagram.com/p__ema011?igsh=cHI5NzNzdjJzMXls" class="d-inline-block rounded-circle border border-light p-2" style="width: 40px; height: 40px;">
+            <i class="bi bi-instagram text-white"></i>
+        </a>
+        <a href="https://x.com/poshoo11?t=bp8I9LtnSc1Qt2B-n9KOCg&s=09" class="d-inline-block rounded-circle border border-light p-2" style="width: 40px; height: 40px;">
+            <i class="bi bi-twitter text-white"></i>
+        </a>
+        </div>
+
+        <!-- Enlaces -->
+        <div class="row text-center justify-content-center text-white-50 mt-4">
+        <div class="col-6 col-sm-3 mb-4 mb-sm-0">
+            <ul class="list-unstyled">
+            <li><a href="acerdade.html" class="text-white text-decoration-none">Acerca de</a></li><br>
+            <li><a href="contacto.html" class="text-white text-decoration-none">Contacto</a></li>
+            </ul>
+        </div>
+        <div class="col-6 col-sm-3 border-start border-light">
+            <ul class="list-unstyled">
+            <br>
+            <li><a href="index.html" class="text-white text-decoration-none">Inicio</a></li>
+            </ul>
+        </div>
+        <div class="col-6 col-sm-3 border-start border-light mt-4 mt-sm-0">
+            <ul class="list-unstyled">
+            <li><a href="catalogo.html" class="text-white text-decoration-none">Productos</a></li><br>
+            <li><a href="carrito.html" class="text-white text-decoration-none">Carrito</a></li>
+            </ul>
+        </div>
+        </div>
+    </div>
+    </footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+</body>
+</html>
